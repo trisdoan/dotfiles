@@ -36,7 +36,7 @@ alias gco="git checkout"
 alias gb='git branch'
 alias gba='git branch -a'
 alias gadd='git add'
-alias ga='git add -p'
+alias gap='git add -p'
 alias gcoall='git checkout -- .'
 alias gr='git remote'
 alias gre='git reset'
@@ -86,6 +86,9 @@ export PNPM_HOME="$HOME/.local/share/pnpm"
 export BUN_INSTALL="$HOME/.bun"
 export PYENV_ROOT="$HOME/.pyenv"
 command -v pyenv >/dev/null && eval "$(pyenv init - bash)"
+
+# Flutter looks for google-chrome by default; point it at Chromium for `flutter run -d chrome`.
+export CHROME_EXECUTABLE=/usr/bin/chromium
 
 # --------------------
 # Vi mode
