@@ -23,6 +23,7 @@ packages:
 
   aur:
     - android-studio
+    - mermaid-cli-chrome
 
   flatpak:
     - com.slack.Slack
