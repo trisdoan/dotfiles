@@ -19,6 +19,7 @@ packages:
     - tailscale
     - vhs
     - wget
+    - act
 
   aur:
     - android-studio
